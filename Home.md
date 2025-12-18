@@ -6,9 +6,11 @@
 
 **A modern web application for meal planning, recipe management, and smart shopping list generation**
 
-[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+React
+FastAPI
+PostgreSQL
+
+(https://www.postgresql.org/)
 
 </div>
 
@@ -118,30 +120,30 @@ Recipe Manager is designed to streamline your cooking experience by providing a 
 <tr>
 <td valign="top">
 
-![React]
-![Vite]
-![JavaScript]
-![CSS Modules]
+React
+Vite
+JavaScript
+CSS Modules
 
 </td>
 <td valign="top">
 
-![Python]
-![FastAPI]
-![SQLAlchemy]
-![Pydantic]
+Python
+FastAPI
+SQLAlchemy
+Pydantic
 
 </td>
 <td valign="top">
 
-![PostgreSQL]
+PostgreSQL
 
 </td>
 <td valign="top">
 
-![Git]
-![GitHub]
-![VS Code]
+Git
+GitHub
+VS Code
 
 </td>
 </tr>
