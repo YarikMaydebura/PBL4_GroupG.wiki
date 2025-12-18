@@ -9,7 +9,6 @@
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -65,21 +64,18 @@ Recipe Manager is designed to streamline your cooking experience by providing a 
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/lock-2.png" width="64"/>
 <br/>
 <strong>Secure Authentication</strong>
 <br/>
 <sub>JWT-based authentication with secure password hashing</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/cookbook.png" width="64"/>
 <br/>
 <strong>Recipe Management</strong>
 <br/>
 <sub>Create, organize, and tag your favorite recipes</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/calendar.png" width="64"/>
 <br/>
 <strong>Meal Planning</strong>
 <br/>
@@ -88,21 +84,18 @@ Recipe Manager is designed to streamline your cooking experience by providing a 
 </tr>
 <tr>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/shopping-cart.png" width="64"/>
 <br/>
 <strong>Smart Shopping Lists</strong>
 <br/>
 <sub>Auto-generated lists from your meal plan</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/search.png" width="64"/>
 <br/>
 <strong>Search & Filter</strong>
 <br/>
 <sub>Find recipes quickly by name or tags</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/ingredients.png" width="64"/>
 <br/>
 <strong>Ingredient Aggregation</strong>
 <br/>
@@ -110,40 +103,6 @@ Recipe Manager is designed to streamline your cooking experience by providing a 
 </td>
 </tr>
 </table>
-
----
-
-## System Architecture
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                         CLIENT LAYER                            │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │                    React Frontend                         │  │
-│  │         (Vite + CSS Modules + React Router)               │  │
-│  └───────────────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
-                              │
-                              │ HTTP/REST API
-                              ▼
-┌─────────────────────────────────────────────────────────────────┐
-│                         SERVER LAYER                            │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │                   FastAPI Backend                         │  │
-│  │         (Pydantic + SQLAlchemy + JWT Auth)                │  │
-│  └───────────────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
-                              │
-                              │ SQL Queries
-                              ▼
-┌─────────────────────────────────────────────────────────────────┐
-│                         DATA LAYER                              │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │                    PostgreSQL                             │  │
-│  │         (Users, Recipes, Meal Plans, Ingredients)         │  │
-│  └───────────────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
-```
 
 ---
 
