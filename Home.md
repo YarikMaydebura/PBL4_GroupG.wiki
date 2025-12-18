@@ -118,30 +118,30 @@ Recipe Manager is designed to streamline your cooking experience by providing a 
 <tr>
 <td valign="top">
 
-![React](https://img.shields.io/badge/-React_18-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS Modules](https://img.shields.io/badge/-CSS_Modules-000000?style=flat-square&logo=css3&logoColor=white)
+![React]
+![Vite]
+![JavaScript]
+![CSS Modules]
 
 </td>
 <td valign="top">
 
-![Python](https://img.shields.io/badge/-Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Python]
+![FastAPI]
+![SQLAlchemy]
+![Pydantic]
 
 </td>
 <td valign="top">
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL_15-336791?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL]
 
 </td>
 <td valign="top">
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Git]
+![GitHub]
+![VS Code]
 
 </td>
 </tr>
@@ -172,18 +172,6 @@ npm install
 ```
 
 For detailed instructions, see the [Installation Guide](Installation-Guide).
-
----
-
-## Project Status
-
-| Component | Status | Progress |
-|-----------|--------|----------|
-| User Authentication | Complete | ![100%](https://progress-bar.dev/100) |
-| Recipe Management | Complete | ![100%](https://progress-bar.dev/100) |
-| Meal Planning | Complete | ![100%](https://progress-bar.dev/100) |
-| Shopping List | In Progress | ![80%](https://progress-bar.dev/80) |
-| Unit Conversion | Planned | ![20%](https://progress-bar.dev/20) |
 
 ---
 
@@ -222,12 +210,6 @@ For detailed instructions, see the [Installation Guide](Installation-Guide).
 **Course:** PBL 4
 **Institution:** Ritsumeikan University
 **Academic Year:** 2025
-
----
-
-## License
-
-This project is licensed under the **MIT License** - see the [LICENSE](../blob/main/LICENSE) file for details.
 
 ---
 
